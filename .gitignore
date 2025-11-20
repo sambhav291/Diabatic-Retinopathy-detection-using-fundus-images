@@ -1,0 +1,19 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Model weights and large files
+classifier.pt
+*.pt
+*.pth
+*.dll
+*.lib
+
+# System files
+__pycache__/
+*.pyc
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

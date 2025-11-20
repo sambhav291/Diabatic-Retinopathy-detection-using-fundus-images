@@ -1,0 +1,114 @@
+{
+  "accuracy": 0.2,
+  "precision_macro": 0.08888888888888888,
+  "precision_weighted": 0.1,
+  "recall_macro": 0.18,
+  "recall_weighted": 0.2,
+  "f1_macro": 0.11868131868131868,
+  "f1_weighted": 0.13296703296703297,
+  "cohen_kappa": 0.1515151515151515,
+  "auc_roc_macro": 0.47890931372549017,
+  "per_class": {
+    "No DR": {
+      "precision": 0.2222222222222222,
+      "recall": 0.4,
+      "f1_score": 0.2857142857142857
+    },
+    "Mild": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0
+    },
+    "Moderate": {
+      "precision": 0.2222222222222222,
+      "recall": 0.5,
+      "f1_score": 0.3076923076923077
+    },
+    "Severe": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0
+    },
+    "Proliferative DR": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0
+    }
+  },
+  "sensitivity_specificity": {
+    "No DR": {
+      "sensitivity": 0.4,
+      "specificity": 0.5333333333333333
+    },
+    "Mild": {
+      "sensitivity": 0.0,
+      "specificity": 0.8666666666666667
+    },
+    "Moderate": {
+      "sensitivity": 0.5,
+      "specificity": 0.5625
+    },
+    "Severe": {
+      "sensitivity": 0.0,
+      "specificity": 1.0
+    },
+    "Proliferative DR": {
+      "sensitivity": 0.0,
+      "specificity": 1.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      0,
+      0
+    ]
+  ],
+  "auc_roc": {
+    "No DR": {
+      "auc": 0.3066666666666667
+    },
+    "Mild": {
+      "auc": 0.56
+    },
+    "Moderate": {
+      "auc": 0.390625
+    },
+    "Severe": {
+      "auc": 0.4313725490196078
+    },
+    "Proliferative DR": {
+      "auc": 0.7058823529411765
+    }
+  }
+}
